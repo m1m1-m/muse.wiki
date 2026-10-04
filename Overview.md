@@ -20,7 +20,7 @@ Flutter app (Android)
    '-- Google Drive REST API  ->  user's Drive / appDataFolder / muse.json + photos
 ```
 
-See [Frontend](Frontend.md) for details.
+See [Frontend](Frontend) for details.
 
 ## Team
 

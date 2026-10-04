@@ -56,7 +56,7 @@ flutter pub get
 flutter run
 ```
 
-Sign-in only works if the build's signing SHA-1 is registered as an OAuth Android client. See [Deployment](Deployment.md).
+Sign-in only works if the build's signing SHA-1 is registered as an OAuth Android client. See [Deployment](Deployment).
 
 ## Test
 

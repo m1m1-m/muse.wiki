@@ -30,7 +30,7 @@ Sign-in fails with `ApiException: 10` when the APK's SHA-1 is not registered.
 
 ## 2. Release APK and IPA (GitHub Actions)
 
-Workflow: [`release.yml`](../.github/workflows/release.yml). Runs on tag `v*`, builds a signed APK and an unsigned iOS IPA, and attaches both to the GitHub Release.
+Workflow: [`release.yml`](https://github.com/m1m1-m/muse/blob/main/.github/workflows/release.yml). Runs on tag `v*`, builds a signed APK and an unsigned iOS IPA, and attaches both to the GitHub Release.
 
 Create keystore, add secrets (repo → Settings → Secrets and variables → Actions):
 
